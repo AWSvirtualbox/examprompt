@@ -4,6 +4,8 @@
 
 ExamPrompt is a 100% client-side, mobile-first Next.js web application for students preparing for exams with AI assistants. Instead of typing ad-hoc prompts under exam pressure, users tap structured goals, source types, marking formats, timelines, and precision guardrails to compile a deterministic, anti-hallucination prompt ready to copy into Gemini, ChatGPT, Claude, or NotebookLM.
 
+![ExamPrompt Quick Mode showing study goals, source materials, and live compiled prompt](docs/screenshots/quick-mode-overview.png)
+
 ## Core Features
 
 - **3 Progressive Modes (`Quick | Standard | Full Control`):** Start with 3-tap prompt generation in `Quick` mode (with core guardrails auto-applied), or switch to `Standard` and `Full Control` for marking mixes, mastery level, output pacing, grounding rules, and conflict handling.
@@ -14,6 +16,16 @@ ExamPrompt is a 100% client-side, mobile-first Next.js web application for stude
 - **Client-Side AI Model Tier Recommender:** Scores prompt complexity (goals, source count/OCR difficulty, strictness) to suggest a Tier 1 (Fast), Tier 2 (Balanced + Thinking), or Tier 3 (Deep Reasoning) model.
 - **Manual Edit Protection:** Edit the compiled prompt directly in the preview textarea without losing changes when toggling UI controls; reset or resync on demand.
 - **Local Library & JSON Backups:** Save custom presets, pin up to 2 user presets to the top rail alongside 4 built-in presets, browse/restore the last 10 copied prompts, and export/import full workspace backups as `.json`.
+
+---
+
+## Screenshots
+
+### Full Control Mode (Marks, Pacing & Guardrails)
+<img src="docs/screenshots/full-control-options.png" alt="ExamPrompt Full Control options for answer style, timeline pacing, and precision guardrails" width="600" />
+
+### Local-First Library & Prompt History
+<img src="docs/screenshots/library-history-modal.png" alt="ExamPrompt Library and Backups modal showing saved prompt history" width="480" />
 
 ---
 
